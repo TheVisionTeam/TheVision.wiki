@@ -24,4 +24,5 @@ client:
 |---|---|---|
 |"audience change"|[IP]|get updated audience list|
 |"friend request"|username|receive friend request|
+|"friend change"|{count, [friend]|updated friend list|
 |"invite"|{username, roomID}|receive invitation into a room|
