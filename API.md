@@ -3,6 +3,7 @@
 | /newRoom | POST | {roomName, roomDesc} | roomID | create a new room |
 | /register | POST | {username, password} | success | user register |
 | /login | POST | {username, password} | (redirect) | user login |
+| /logout | GET | | (redirect) | user logout |
 | /friend/add | POST | username | success | add friend by username or accept other's friend request |
 | /friend/decline | POST | username | success | decline other's friend request |
 | /friend/request | GET | | {count, [username]} | get all friend request when offline |
