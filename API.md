@@ -1,6 +1,6 @@
 | url        | method      | payload  | return | desc|
 | ------------- |-------------| -----|---|---|
-| /newRoom | POST | {roomName, roomDesc, anchorIP} | roomID | create a new room |
+| /newRoom | POST | {roomName, roomDesc} | roomID | create a new room |
 
 socket:
 
